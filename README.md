@@ -9,7 +9,7 @@ It is used **only to distribute official release builds** of the game.
 
 ## 📦 What is this repository for?
 
-- Hosting **official release files** (APK / EXE / ZIP, etc.)
+- Hosting **official release files** (APK and more in the future)
 - Providing **download links** for players
 - Sharing **basic information** about the game
 
