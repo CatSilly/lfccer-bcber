@@ -1,3 +1,4 @@
+(This project are discontinued, [more info here](https://lunacute.itch.io/lfccer-bcber/devlog/1468983/lfccer-bcber-project-temporarily-suspended))
 # 🔴 Lfccer Bcber
 
 Welcome to the official release repository of **Lfccer Bcber**!
